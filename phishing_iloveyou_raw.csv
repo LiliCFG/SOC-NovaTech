@@ -1,0 +1,351 @@
+id_evento,departamento,capacitacion_previa,senuelo_usado,abrio_adjunto,horas_capacitacion,tiempo_reaccion_seg,puntaje_vulnerabilidad,archivos_en_riesgo,impacto_economico_mxn
+EVT-001,Ventas,Si,Factura_Urgente,No,7.7,32.7,35.2,46,2713.51
+EVT-002,Operaciones,No,LoveLetter_Adjunto,Si,2.5,76.6,84.9,42,33559.89
+EVT-003,Recursos Humanos,No,LoveLetter_Adjunto,Si,2.4,74.1,79.3,42,29752.75
+EVT-004,Finanzas,Si,LoveLetter_Adjunto,No,10.3,45.0,39.2,71,3009.82
+EVT-005,TI,Si,LoveLetter_Adjunto,No,12.0,43.7,24.2,51,2235.02
+EVT-006,TI,No,Actualizacion_RH,Si,1.4,310.0,62.9,48,25790.32
+EVT-007,TI,Si,LoveLetter_Adjunto,No,6.6,66.3,46.1,39,1545.14
+EVT-008,Operaciones,No,Actualizacion_RH,Si,1.2,,83.2,40,26207.72
+EVT-009,Finanzas,No,LoveLetter_Adjunto,Si,0.0,,95.9,76,41695.06
+EVT-010,Recursos Humanos,No,Factura_Urgente,Si,1.4,68.8,86.6,50,31715.99
+EVT-011,TI,Si,Actualizacion_RH,No,6.7,24.4,44.5,44,1833.8
+EVT-012,Operaciones,No,Factura_Urgente,Si,0.2,104.2,66.5,34,19418.84
+EVT-013,Operaciones,Si,Factura_Urgente,Si,4.8,61.5,58.7,57,29613.44
+EVT-014,Ventas,No,Factura_Urgente,Si,3.2,99.4,47.4,41,21499.49
+EVT-015,TI,No,LoveLetter_Adjunto,Si,2.6,38.7,69.9,44,27912.6
+EVT-016,TI,Si,Actualizacion_RH,No,6.0,39.7,50.8,50,2171.84
+EVT-017,Ventas,No,Actualizacion_RH,Si,0.3,55.4,72.3,45,30466.05
+EVT-018,Finanzas,No,Actualizacion_RH,No,2.6,98.1,51.7,76,3104.26
+EVT-019,Ventas,Si,LoveLetter_Adjunto,No,10.6,36.7,37.3,52,2337.18
+EVT-020,Ventas,Si,Factura_Urgente,No,5.5,53.9,49.3,42,1803.76
+EVT-021,Finanzas,Si,Actualizacion_RH,No,9.5,41.4,26.0,72,3091.26
+EVT-022,TI,Si,LoveLetter_Adjunto,No,7.1,47.8,20.2,45,1733.62
+EVT-023,Ventas,Si,LoveLetter_Adjunto,No,7.4,345.5,,30,1477.81
+EVT-024,Ventas,No,Factura_Urgente,Si,0.0,94.9,94.8,46,32844.98
+EVT-025,Finanzas,Si,Factura_Urgente,No,5.3,41.9,71.0,78,3565.95
+EVT-026,Recursos Humanos,Si,Actualizacion_RH,No,8.3,,38.0,39,2153.45
+EVT-027,TI,No,LoveLetter_Adjunto,Si,0.0,117.6,72.3,50,30270.86
+EVT-028,Finanzas,Si,Actualizacion_RH,Si,8.5,42.8,45.9,72,25068.82
+EVT-029,Finanzas,No,LoveLetter_Adjunto,Si,1.5,62.2,62.1,63,28923.84
+EVT-030,TI,Si,LoveLetter_Adjunto,No,12.0,70.4,29.3,51,1704.23
+EVT-031,Finanzas,Si,LoveLetter_Adjunto,No,6.2,55.9,58.6,75,3079.25
+EVT-032,TI,No,Actualizacion_RH,Si,3.1,102.3,76.3,51,27119.3
+EVT-033,TI,No,Factura_Urgente,Si,1.7,79.2,69.7,49,27731.16
+EVT-034,Operaciones,No,Factura_Urgente,No,1.0,115.2,71.8,57,2662.2
+EVT-035,Operaciones,No,Factura_Urgente,Si,1.6,50.1,62.8,32,16964.79
+EVT-036,Operaciones,No,Actualizacion_RH,Si,2.2,81.7,60.7,52,24937.73
+EVT-037,Ventas,Si,Factura_Urgente,No,10.3,46.5,31.6,51,2415.68
+EVT-038,TI,Si,Actualizacion_RH,Si,6.4,54.3,54.0,42,27804.26
+EVT-039,Recursos Humanos,No,Factura_Urgente,Si,0.7,101.5,83.7,58,33367.42
+EVT-040,Ventas,No,Factura_Urgente,Si,0.7,72.7,67.4,47,24074.37
+EVT-041,TI,No,Factura_Urgente,Si,0.0,24.7,92.2,41,34955.61
+EVT-042,Finanzas,Si,LoveLetter_Adjunto,No,8.8,50.0,37.6,84,3994.52
+EVT-043,TI,Si,Factura_Urgente,No,7.9,72.3,43.8,50,1371.55
+EVT-044,Operaciones,No,Factura_Urgente,No,0.7,90.9,67.9,49,2140.15
+EVT-045,Ventas,Si,LoveLetter_Adjunto,No,10.6,56.9,9.4,42,1947.22
+EVT-046,Recursos Humanos,No,Actualizacion_RH,Si,2.6,58.4,75.2,44,27215.1
+EVT-047,Ventas,No,Factura_Urgente,Si,1.1,97.0,80.3,42,28721.13
+EVT-048,Finanzas,Si,Factura_Urgente,No,6.7,290.0,46.5,83,3968.03
+EVT-049,Finanzas,No,Actualizacion_RH,Si,0.7,42.9,75.6,67,37246.54
+EVT-050,TI,No,Factura_Urgente,Si,1.8,89.0,75.2,32,21082.56
+EVT-051,Operaciones,Si,LoveLetter_Adjunto,No,8.8,45.6,25.3,37,1507.78
+EVT-052,Recursos Humanos,No,Actualizacion_RH,Si,4.0,80.2,55.8,44,24906.83
+EVT-053,Operaciones,Si,Factura_Urgente,No,7.1,20.3,55.0,40,2357.38
+EVT-054,Operaciones,No,LoveLetter_Adjunto,No,1.9,71.3,57.9,48,2444.22
+EVT-055,Finanzas,Si,LoveLetter_Adjunto,No,4.7,33.0,60.6,75,3546.74
+EVT-056,Operaciones,No,Actualizacion_RH,Si,2.0,82.8,56.5,55,27680.44
+EVT-057,TI,Si,Factura_Urgente,Si,7.4,77.0,50.6,50,23779.36
+EVT-058,TI,Si,Factura_Urgente,No,11.1,35.1,29.9,48,2107.98
+EVT-059,TI,No,Actualizacion_RH,Si,1.6,96.9,55.8,43,24670.77
+EVT-060,Ventas,Si,Actualizacion_RH,Si,7.9,44.0,55.1,41,29316.89
+EVT-061,Ventas,Si,LoveLetter_Adjunto,No,7.5,63.4,,40,2445.91
+EVT-062,Ventas,No,LoveLetter_Adjunto,No,4.0,92.2,53.1,38,1581.19
+EVT-063,Operaciones,No,LoveLetter_Adjunto,Si,0.8,44.0,76.5,44,29451.36
+EVT-064,Ventas,No,Factura_Urgente,Si,0.0,67.1,88.9,36,27829.7
+EVT-065,Ventas,No,LoveLetter_Adjunto,No,1.4,108.3,62.3,46,2304.36
+EVT-066,Finanzas,Si,Factura_Urgente,No,9.6,46.5,37.3,70,2855.29
+EVT-067,TI,Si,Actualizacion_RH,No,8.9,85.0,43.8,47,1548.89
+EVT-068,Operaciones,Si,Actualizacion_RH,No,11.2,27.0,36.4,37,1752.41
+EVT-069,TI,No,LoveLetter_Adjunto,No,3.5,99.2,64.6,46,2473.79
+EVT-070,Operaciones,No,Actualizacion_RH,Si,0.8,76.5,71.1,42,29224.48
+EVT-071,Recursos Humanos,No,LoveLetter_Adjunto,Si,2.2,68.9,,52,29961.96
+EVT-072,TI,No,Actualizacion_RH,Si,3.5,113.3,63.8,48,26973.15
+EVT-073,TI,Si,LoveLetter_Adjunto,No,9.1,,28.7,43,1900.03
+EVT-074,Operaciones,Si,Factura_Urgente,No,8.5,42.5,13.7,51,2514.33
+EVT-075,Recursos Humanos,Si,Actualizacion_RH,Si,9.6,51.8,40.9,46,22642.85
+EVT-076,Recursos Humanos,No,LoveLetter_Adjunto,Si,0.3,64.2,85.3,39,30094.04
+EVT-077,Recursos Humanos,Si,LoveLetter_Adjunto,No,10.3,56.7,11.3,47,2857.2
+EVT-078,TI,No,Factura_Urgente,Si,0.0,93.5,68.4,46,30311.96
+EVT-079,Ventas,Si,Factura_Urgente,No,7.2,53.3,52.9,38,1571.43
+EVT-080,TI,Si,Factura_Urgente,No,7.8,47.6,64.0,41,1200.37
+EVT-081,Operaciones,Si,Factura_Urgente,No,9.9,63.8,35.6,44,1874.94
+EVT-082,Finanzas,No,Factura_Urgente,Si,0.0,48.9,71.1,55,31115.39
+EVT-083,Ventas,No,LoveLetter_Adjunto,No,1.9,105.1,68.1,49,2589.12
+EVT-084,TI,Si,LoveLetter_Adjunto,Si,6.7,65.7,62.3,39,22098.29
+EVT-085,Ventas,Si,LoveLetter_Adjunto,No,7.6,35.3,39.2,40,1328.25
+EVT-086,Ventas,No,Actualizacion_RH,Si,1.9,87.5,62.2,42,21970.41
+EVT-087,Recursos Humanos,Si,Factura_Urgente,No,7.9,39.7,39.4,52,2608.61
+EVT-088,Finanzas,No,Factura_Urgente,Si,0.0,150.4,68.9,67,37170.35
+EVT-089,Operaciones,No,Factura_Urgente,Si,3.5,,64.1,52,32978.92
+EVT-090,Finanzas,Si,Actualizacion_RH,Si,9.0,380.0,54.7,64,27268.76
+EVT-091,TI,Si,LoveLetter_Adjunto,No,8.8,62.8,43.2,44,2004.03
+EVT-092,Recursos Humanos,No,Factura_Urgente,Si,1.4,101.5,69.6,53,26254.23
+EVT-093,Recursos Humanos,Si,Factura_Urgente,Si,6.9,47.2,45.6,43,20228.76
+EVT-094,Finanzas,Si,Factura_Urgente,No,7.9,52.0,29.2,77,2931.89
+EVT-095,Recursos Humanos,No,LoveLetter_Adjunto,No,2.1,87.1,77.4,44,1840.22
+EVT-096,Finanzas,No,Actualizacion_RH,Si,0.4,93.0,75.5,83,39159.43
+EVT-097,Finanzas,No,Actualizacion_RH,Si,1.7,96.7,69.0,83,41650.95
+EVT-098,Ventas,No,Factura_Urgente,Si,0.0,,,46,33870.3
+EVT-099,TI,Si,Factura_Urgente,No,8.7,45.2,43.4,44,1741.21
+EVT-100,TI,Si,Actualizacion_RH,No,7.9,45.9,36.9,37,708.88
+EVT-101,TI,No,Factura_Urgente,Si,0.6,69.7,71.4,49,31680.08
+EVT-102,Finanzas,No,LoveLetter_Adjunto,Si,3.0,57.8,76.0,68,38306.1
+EVT-103,Ventas,Si,Factura_Urgente,No,9.6,56.3,37.8,47,2330.05
+EVT-104,Finanzas,No,Factura_Urgente,Si,2.2,99.1,54.9,73,35759.83
+EVT-105,Operaciones,Si,Factura_Urgente,No,7.8,57.2,53.2,42,1778.0
+EVT-106,Ventas,Si,Factura_Urgente,Si,6.1,50.7,45.4,43,21363.31
+EVT-107,Ventas,Si,Actualizacion_RH,No,9.9,47.7,53.2,52,2546.12
+EVT-108,Recursos Humanos,Si,Actualizacion_RH,Si,4.5,42.6,68.9,42,24044.23
+EVT-109,Ventas,Si,Factura_Urgente,No,6.4,63.7,46.2,35,2448.64
+EVT-110,TI,Si,LoveLetter_Adjunto,Si,8.3,61.3,54.5,43,23571.71
+EVT-111,Ventas,Si,Actualizacion_RH,No,10.6,37.2,33.1,48,1927.74
+EVT-112,TI,No,Actualizacion_RH,Si,1.1,100.7,81.4,43,26434.75
+EVT-113,Operaciones,No,LoveLetter_Adjunto,Si,1.7,75.5,75.3,37,23444.37
+EVT-114,Operaciones,No,Actualizacion_RH,Si,1.3,80.4,64.4,46,29016.96
+EVT-115,Finanzas,No,Actualizacion_RH,Si,2.3,48.6,62.0,70,30186.06
+EVT-116,Operaciones,Si,Factura_Urgente,Si,3.1,60.1,74.5,62,32211.97
+EVT-117,Operaciones,Si,Factura_Urgente,No,8.4,61.3,38.7,56,2227.35
+EVT-118,TI,No,Factura_Urgente,Si,0.0,94.7,74.2,48,28994.43
+EVT-119,Operaciones,Si,LoveLetter_Adjunto,No,5.5,58.2,,50,2269.72
+EVT-120,Finanzas,No,LoveLetter_Adjunto,Si,2.1,83.1,73.0,74,37809.55
+EVT-121,Operaciones,Si,Actualizacion_RH,Si,8.0,39.0,63.2,50,29108.14
+EVT-122,Operaciones,No,LoveLetter_Adjunto,Si,0.0,67.5,67.9,37,25898.59
+EVT-123,Ventas,Si,LoveLetter_Adjunto,Si,4.9,59.2,57.2,46,22551.49
+EVT-124,TI,No,Factura_Urgente,Si,4.0,91.3,74.2,44,26725.61
+EVT-125,Ventas,No,Factura_Urgente,Si,1.5,92.8,70.8,56,33650.91
+EVT-126,Ventas,No,Actualizacion_RH,Si,2.5,70.4,71.5,53,32066.62
+EVT-127,Operaciones,Si,LoveLetter_Adjunto,No,11.2,52.9,19.7,45,1866.12
+EVT-128,Operaciones,No,LoveLetter_Adjunto,Si,1.4,106.1,76.0,46,29278.7
+EVT-129,TI,No,Factura_Urgente,Si,2.6,71.5,65.0,28,15714.44
+EVT-130,Finanzas,No,Factura_Urgente,Si,1.2,63.0,,89,43393.34
+EVT-131,Ventas,No,LoveLetter_Adjunto,Si,1.8,97.3,,50,35414.42
+EVT-132,Ventas,No,Factura_Urgente,Si,1.9,,94.4,48,29982.27
+EVT-133,TI,Si,LoveLetter_Adjunto,Si,7.0,38.5,53.4,59,26406.19
+EVT-134,Ventas,No,LoveLetter_Adjunto,No,2.7,95.6,69.5,51,2873.92
+EVT-135,Operaciones,No,Factura_Urgente,No,1.3,325.0,74.3,47,2342.24
+EVT-136,Ventas,No,Factura_Urgente,Si,0.6,51.9,72.1,49,27076.11
+EVT-137,Finanzas,Si,Actualizacion_RH,No,7.3,21.5,49.8,83,4280.03
+EVT-138,Recursos Humanos,Si,Factura_Urgente,No,9.7,51.0,33.5,47,2771.25
+EVT-139,Ventas,No,Factura_Urgente,Si,1.5,73.9,73.2,41,25706.08
+EVT-140,Operaciones,No,Factura_Urgente,Si,1.5,85.2,84.1,43,30758.46
+EVT-141,Operaciones,Si,LoveLetter_Adjunto,No,8.6,57.2,31.5,38,1807.15
+EVT-142,Ventas,No,Factura_Urgente,Si,2.1,91.0,79.8,34,25911.05
+EVT-143,Finanzas,Si,LoveLetter_Adjunto,Si,8.8,25.5,52.7,60,27838.19
+EVT-144,Ventas,Si,Actualizacion_RH,Si,10.2,37.3,33.0,48,22225.15
+EVT-145,Ventas,Si,LoveLetter_Adjunto,No,7.9,37.2,23.9,37,2434.38
+EVT-146,TI,Si,Factura_Urgente,No,8.9,34.8,34.0,68,2750.15
+EVT-147,Finanzas,No,LoveLetter_Adjunto,Si,1.5,68.2,83.9,64,34339.67
+EVT-148,Finanzas,Si,Actualizacion_RH,No,10.4,45.3,33.1,82,3501.49
+EVT-149,TI,No,Factura_Urgente,No,0.2,,67.6,30,559.8
+EVT-150,Ventas,No,Factura_Urgente,No,1.1,44.4,68.5,46,2370.44
+EVT-151,Operaciones,No,LoveLetter_Adjunto,Si,0.8,57.4,82.5,41,25942.5
+EVT-152,Ventas,No,Factura_Urgente,Si,1.3,109.2,77.6,47,26222.88
+EVT-153,TI,Si,LoveLetter_Adjunto,No,7.8,48.8,42.2,40,968.88
+EVT-154,Finanzas,No,Actualizacion_RH,Si,2.1,,65.5,65,33121.85
+EVT-155,Operaciones,No,LoveLetter_Adjunto,Si,1.4,85.5,68.3,42,27691.18
+EVT-156,Ventas,Si,LoveLetter_Adjunto,No,6.2,29.7,42.6,30,1494.26
+EVT-157,Recursos Humanos,No,LoveLetter_Adjunto,Si,1.6,106.6,86.5,52,33230.13
+EVT-158,Recursos Humanos,No,Factura_Urgente,Si,0.0,113.9,74.9,39,27338.99
+EVT-159,Ventas,No,Factura_Urgente,Si,0.4,74.1,87.8,34,27795.93
+EVT-160,Recursos Humanos,No,LoveLetter_Adjunto,Si,1.3,52.8,86.9,42,27017.87
+EVT-161,Ventas,No,Actualizacion_RH,Si,0.0,72.9,87.5,34,27003.41
+EVT-162,Finanzas,Si,Factura_Urgente,Si,9.0,41.1,35.2,75,31246.35
+EVT-163,Finanzas,No,Factura_Urgente,Si,3.3,60.8,67.6,70,34585.95
+EVT-164,Finanzas,No,Factura_Urgente,Si,3.0,60.9,64.9,67,27905.81
+EVT-165,TI,Si,Factura_Urgente,No,5.6,54.7,45.3,46,1874.69
+EVT-166,Operaciones,Si,Factura_Urgente,Si,7.4,55.1,49.3,46,29125.33
+EVT-167,Ventas,Si,LoveLetter_Adjunto,No,7.5,62.8,34.5,50,2259.05
+EVT-168,TI,No,LoveLetter_Adjunto,Si,1.1,65.3,84.6,37,25247.81
+EVT-169,TI,No,Actualizacion_RH,Si,0.8,76.9,70.1,42,26991.37
+EVT-170,Finanzas,Si,Actualizacion_RH,No,9.3,40.9,39.9,74,3409.47
+EVT-171,Recursos Humanos,No,Factura_Urgente,Si,1.0,101.6,76.4,49,32413.84
+EVT-172,TI,Si,LoveLetter_Adjunto,No,7.6,23.2,42.9,48,1928.35
+EVT-173,Finanzas,No,Factura_Urgente,Si,1.7,41.4,76.3,79,40842.45
+EVT-174,Ventas,No,Factura_Urgente,No,1.5,61.6,67.0,41,2123.47
+EVT-175,Finanzas,No,LoveLetter_Adjunto,Si,2.0,49.1,77.7,68,35390.63
+EVT-176,TI,Si,LoveLetter_Adjunto,No,6.1,50.1,39.0,48,2124.76
+EVT-177,Recursos Humanos,Si,Factura_Urgente,No,5.5,36.5,55.6,48,3027.97
+EVT-178,Ventas,Si,Factura_Urgente,Si,6.9,63.7,66.7,43,27946.79
+EVT-179,Operaciones,Si,LoveLetter_Adjunto,No,11.1,48.0,20.8,50,98500.0
+EVT-180,TI,No,LoveLetter_Adjunto,Si,2.6,59.9,60.4,48,28282.4
+EVT-181,Ventas,No,LoveLetter_Adjunto,Si,0.0,86.6,82.9,48,30120.28
+EVT-182,TI,No,Factura_Urgente,No,1.2,83.5,74.5,54,2302.7
+EVT-183,Operaciones,No,LoveLetter_Adjunto,Si,0.1,66.1,80.9,44,28824.99
+EVT-184,Operaciones,No,LoveLetter_Adjunto,Si,0.0,85.9,82.6,43,28252.39
+EVT-185,Ventas,No,Actualizacion_RH,Si,2.1,70.0,75.0,41,29599.27
+EVT-186,Recursos Humanos,No,LoveLetter_Adjunto,No,2.4,,78.2,53,2705.85
+EVT-187,Operaciones,No,Factura_Urgente,No,0.8,118.8,78.5,58,2954.89
+EVT-188,Finanzas,Si,LoveLetter_Adjunto,No,8.3,36.5,40.0,77,2898.51
+EVT-189,Finanzas,Si,LoveLetter_Adjunto,No,9.3,,44.4,76,2959.54
+EVT-190,Ventas,Si,LoveLetter_Adjunto,No,8.8,60.2,58.2,52,1204.37
+EVT-191,TI,No,Factura_Urgente,Si,0.0,99.9,76.7,41,28433.74
+EVT-192,Operaciones,No,Actualizacion_RH,Si,1.7,56.7,61.4,51,25245.66
+EVT-193,Operaciones,Si,Actualizacion_RH,No,10.1,59.9,45.1,54,2636.78
+EVT-194,Finanzas,No,Factura_Urgente,Si,2.2,115.8,67.4,73,36153.94
+EVT-195,Ventas,No,Factura_Urgente,No,1.6,57.3,50.5,41,1836.08
+EVT-196,Ventas,Si,LoveLetter_Adjunto,Si,6.1,46.6,59.8,47,25424.71
+EVT-197,Recursos Humanos,Si,LoveLetter_Adjunto,No,11.0,51.7,25.6,49,2286.9
+EVT-198,Operaciones,No,Actualizacion_RH,Si,1.3,88.0,71.5,44,29048.67
+EVT-199,Operaciones,No,LoveLetter_Adjunto,Si,1.5,94.1,74.7,51,32811.49
+EVT-200,Recursos Humanos,No,LoveLetter_Adjunto,Si,0.4,89.5,78.1,49,32381.42
+EVT-201,Finanzas,No,LoveLetter_Adjunto,Si,1.0,90.6,80.4,72,39692.49
+EVT-202,TI,No,LoveLetter_Adjunto,Si,0.4,52.8,72.1,39,24670.28
+EVT-203,TI,No,LoveLetter_Adjunto,Si,1.3,105.0,77.3,36,24004.63
+EVT-204,Operaciones,No,Factura_Urgente,Si,3.6,107.7,60.1,53,28609.52
+EVT-205,Finanzas,No,Factura_Urgente,Si,0.0,77.0,85.0,75,41632.82
+EVT-206,TI,Si,Actualizacion_RH,No,11.8,50.8,33.1,45,2182.32
+EVT-207,TI,Si,Actualizacion_RH,No,11.0,39.4,21.8,42,1594.78
+EVT-208,Recursos Humanos,Si,LoveLetter_Adjunto,No,8.4,43.6,52.2,40,1872.5
+EVT-209,TI,No,LoveLetter_Adjunto,Si,0.7,94.6,69.9,48,25651.2
+EVT-210,TI,No,Factura_Urgente,Si,2.7,80.6,74.1,46,25965.7
+EVT-211,Finanzas,No,Factura_Urgente,Si,0.8,106.7,78.0,66,34809.06
+EVT-212,Recursos Humanos,Si,LoveLetter_Adjunto,Si,5.5,41.7,71.8,64,34173.03
+EVT-213,Recursos Humanos,Si,Factura_Urgente,Si,7.0,48.0,45.8,55,24532.58
+EVT-214,Ventas,Si,Factura_Urgente,No,4.2,56.4,56.6,46,2249.45
+EVT-215,Recursos Humanos,Si,Factura_Urgente,No,8.3,27.8,42.1,32,1824.79
+EVT-216,Ventas,No,Factura_Urgente,Si,0.8,78.2,71.7,47,112000.0
+EVT-217,Ventas,Si,LoveLetter_Adjunto,No,6.5,40.3,57.6,56,2819.96
+EVT-218,Recursos Humanos,Si,Actualizacion_RH,No,10.6,,17.1,37,1776.71
+EVT-219,Finanzas,No,Actualizacion_RH,No,3.1,79.1,,66,2589.64
+EVT-220,Operaciones,Si,LoveLetter_Adjunto,No,4.6,45.9,48.1,51,2422.41
+EVT-221,Recursos Humanos,Si,Actualizacion_RH,No,7.9,41.7,53.1,41,1448.32
+EVT-222,Finanzas,No,Factura_Urgente,Si,0.6,46.7,91.7,65,36910.62
+EVT-223,TI,Si,Actualizacion_RH,No,10.9,52.6,30.1,48,2235.73
+EVT-224,Ventas,No,Actualizacion_RH,Si,0.7,112.4,73.4,47,34021.79
+EVT-225,Ventas,No,Factura_Urgente,Si,3.9,53.6,61.9,50,26688.38
+EVT-226,Ventas,No,LoveLetter_Adjunto,Si,1.7,97.2,,48,29800.16
+EVT-227,Operaciones,Si,LoveLetter_Adjunto,No,7.2,62.5,38.2,42,2118.8
+EVT-228,Ventas,No,Factura_Urgente,Si,1.7,87.8,73.0,56,35317.93
+EVT-229,Operaciones,Si,Factura_Urgente,Si,8.8,57.4,49.4,35,15996.93
+EVT-230,Finanzas,Si,LoveLetter_Adjunto,Si,4.3,33.0,64.3,75,31108.06
+EVT-231,Recursos Humanos,Si,LoveLetter_Adjunto,Si,10.5,26.2,34.7,36,16210.91
+EVT-232,Finanzas,No,Actualizacion_RH,Si,0.7,66.8,84.5,74,40346.84
+EVT-233,Finanzas,Si,Actualizacion_RH,No,6.2,53.3,25.7,65,2779.75
+EVT-234,Finanzas,Si,Factura_Urgente,No,8.3,35.4,48.7,71,2392.02
+EVT-235,TI,No,LoveLetter_Adjunto,No,2.9,80.5,59.3,61,2589.66
+EVT-236,Recursos Humanos,Si,LoveLetter_Adjunto,No,8.0,63.8,26.2,45,1902.75
+EVT-237,Ventas,Si,LoveLetter_Adjunto,No,6.4,31.3,55.3,46,2323.46
+EVT-238,TI,Si,Actualizacion_RH,Si,6.2,71.0,64.4,47,24561.51
+EVT-239,Finanzas,Si,LoveLetter_Adjunto,No,7.4,35.4,,64,3551.47
+EVT-240,TI,Si,Factura_Urgente,No,9.8,56.9,44.9,41,1080.34
+EVT-241,Operaciones,Si,LoveLetter_Adjunto,Si,8.6,43.4,56.3,44,26196.94
+EVT-242,Operaciones,No,Factura_Urgente,Si,1.2,92.4,85.3,47,30088.86
+EVT-243,Operaciones,Si,Factura_Urgente,Si,9.0,40.4,54.9,41,21857.38
+EVT-244,Ventas,Si,Actualizacion_RH,Si,2.0,45.7,76.5,43,27131.59
+EVT-245,TI,No,LoveLetter_Adjunto,No,2.0,92.6,70.1,49,2660.82
+EVT-246,Operaciones,Si,LoveLetter_Adjunto,Si,4.0,34.0,45.6,36,16357.88
+EVT-247,Ventas,No,LoveLetter_Adjunto,No,0.7,101.1,72.7,36,1180.55
+EVT-248,Operaciones,Si,Actualizacion_RH,No,5.3,40.8,47.2,49,2773.2
+EVT-249,Operaciones,Si,Actualizacion_RH,No,4.9,44.8,77.6,45,1979.61
+EVT-250,Operaciones,Si,Factura_Urgente,No,9.8,34.1,34.2,47,2203.62
+EVT-251,Ventas,Si,Factura_Urgente,No,6.6,12.1,50.8,44,2473.9
+EVT-252,Ventas,Si,Factura_Urgente,Si,8.2,45.3,48.0,53,25146.24
+EVT-253,Operaciones,Si,LoveLetter_Adjunto,No,7.4,,46.6,35,1813.2
+EVT-254,Ventas,Si,Actualizacion_RH,Si,8.5,59.0,57.6,47,25854.19
+EVT-255,TI,Si,Factura_Urgente,No,7.7,47.7,39.0,34,1477.13
+EVT-256,Finanzas,Si,Factura_Urgente,No,4.9,44.3,58.8,60,2728.91
+EVT-257,Operaciones,Si,Factura_Urgente,No,9.5,48.3,30.1,46,1469.91
+EVT-258,Recursos Humanos,Si,LoveLetter_Adjunto,No,6.5,55.7,37.5,48,1848.47
+EVT-259,Finanzas,Si,LoveLetter_Adjunto,Si,4.4,31.5,53.3,74,36406.11
+EVT-260,TI,No,Factura_Urgente,Si,0.2,114.0,76.8,41,25823.44
+EVT-261,Finanzas,Si,LoveLetter_Adjunto,No,10.5,58.0,28.8,80,105400.0
+EVT-262,Operaciones,No,Factura_Urgente,Si,1.2,97.2,66.3,47,22051.69
+EVT-263,TI,No,LoveLetter_Adjunto,Si,1.9,68.7,56.5,42,23868.6
+EVT-264,Finanzas,Si,Factura_Urgente,No,6.8,48.3,48.0,69,3647.63
+EVT-265,Operaciones,No,LoveLetter_Adjunto,Si,2.5,125.8,53.0,49,25913.4
+EVT-266,Recursos Humanos,No,Factura_Urgente,Si,0.8,65.1,81.8,42,28108.3
+EVT-267,Recursos Humanos,Si,Factura_Urgente,Si,8.3,,43.1,49,24243.21
+EVT-268,Recursos Humanos,Si,LoveLetter_Adjunto,No,8.4,40.0,28.0,48,1849.05
+EVT-269,Ventas,No,Factura_Urgente,No,1.2,73.5,69.9,50,2873.52
+EVT-270,Ventas,No,Factura_Urgente,No,3.4,81.0,56.2,43,1322.82
+EVT-271,Operaciones,Si,Factura_Urgente,No,7.0,30.7,50.9,40,2451.86
+EVT-272,Operaciones,Si,Actualizacion_RH,Si,7.1,27.5,60.2,42,24320.03
+EVT-273,Operaciones,Si,Factura_Urgente,No,7.4,50.3,28.4,42,1792.92
+EVT-274,Operaciones,Si,LoveLetter_Adjunto,No,7.4,48.7,,37,909.0
+EVT-275,Finanzas,No,LoveLetter_Adjunto,Si,1.7,71.2,69.2,67,35557.76
+EVT-276,Finanzas,Si,LoveLetter_Adjunto,Si,7.6,51.4,51.7,68,29683.7
+EVT-277,Recursos Humanos,Si,Factura_Urgente,No,9.0,44.9,41.3,48,1916.94
+EVT-278,Finanzas,No,LoveLetter_Adjunto,Si,0.7,99.9,67.8,73,34320.07
+EVT-279,Recursos Humanos,Si,Factura_Urgente,No,7.7,25.6,41.9,37,2048.12
+EVT-280,Recursos Humanos,Si,Factura_Urgente,Si,3.5,36.4,55.4,47,23112.74
+EVT-281,Operaciones,No,LoveLetter_Adjunto,Si,3.0,99.4,75.3,43,22886.33
+EVT-282,Ventas,No,Actualizacion_RH,Si,1.5,,71.8,36,25622.86
+EVT-283,Ventas,Si,LoveLetter_Adjunto,Si,9.5,45.5,55.2,37,17198.14
+EVT-284,TI,No,LoveLetter_Adjunto,No,3.5,103.3,62.4,39,2474.49
+EVT-285,Finanzas,Si,Factura_Urgente,No,11.7,48.3,21.0,71,2900.92
+EVT-286,TI,Si,Factura_Urgente,No,7.2,51.2,32.7,54,3092.48
+EVT-287,Finanzas,No,Factura_Urgente,No,2.2,58.1,51.4,67,2917.78
+EVT-288,Finanzas,Si,Factura_Urgente,Si,5.4,39.4,39.7,71,29049.26
+EVT-289,Ventas,Si,LoveLetter_Adjunto,Si,8.7,42.7,,46,19871.56
+EVT-290,Finanzas,Si,Actualizacion_RH,Si,5.4,43.6,59.6,68,29557.42
+EVT-291,TI,Si,Actualizacion_RH,No,6.3,65.9,35.9,37,1620.67
+EVT-292,TI,Si,Factura_Urgente,No,11.3,55.8,37.9,44,1824.7
+EVT-293,Operaciones,Si,LoveLetter_Adjunto,No,7.1,32.4,42.9,50,2227.63
+EVT-294,Ventas,Si,Factura_Urgente,Si,7.9,51.5,45.4,52,22598.88
+EVT-295,TI,Si,Factura_Urgente,No,9.2,55.0,53.8,44,2336.52
+EVT-296,Finanzas,No,LoveLetter_Adjunto,Si,0.5,76.4,84.4,77,43090.2
+EVT-297,Recursos Humanos,No,Actualizacion_RH,Si,0.8,,72.0,36,25945.41
+EVT-298,Ventas,No,LoveLetter_Adjunto,Si,2.2,89.2,60.1,66,30906.97
+EVT-299,Finanzas,No,Actualizacion_RH,No,3.5,83.9,42.5,75,3527.52
+EVT-300,TI,Si,Factura_Urgente,No,7.4,30.4,39.3,43,2059.66
+EVT-301,TI,Si,LoveLetter_Adjunto,Si,7.9,44.7,42.0,48,22939.7
+EVT-302,Finanzas,No,Factura_Urgente,Si,2.0,63.3,60.0,59,124000.0
+EVT-303,Finanzas,No,Actualizacion_RH,Si,2.9,85.9,64.3,65,31963.16
+EVT-304,Finanzas,No,Factura_Urgente,Si,0.8,147.7,75.3,69,36164.23
+EVT-305,Recursos Humanos,Si,Actualizacion_RH,Si,8.8,43.5,38.0,43,18116.6
+EVT-306,Operaciones,Si,Factura_Urgente,No,5.2,50.1,49.5,47,2212.41
+EVT-307,Finanzas,Si,Factura_Urgente,No,10.8,36.3,33.2,68,3035.84
+EVT-308,Ventas,Si,Actualizacion_RH,No,5.2,,59.8,44,2431.11
+EVT-309,Recursos Humanos,No,LoveLetter_Adjunto,Si,1.4,91.2,61.6,47,23084.79
+EVT-310,Ventas,No,Factura_Urgente,Si,2.0,95.4,82.8,51,31622.66
+EVT-311,Ventas,Si,LoveLetter_Adjunto,No,7.4,76.3,45.2,52,2736.07
+EVT-312,TI,No,Actualizacion_RH,Si,1.0,57.1,,51,30906.04
+EVT-313,TI,No,Actualizacion_RH,Si,2.4,92.4,,43,27238.78
+EVT-314,Operaciones,Si,LoveLetter_Adjunto,No,8.3,43.0,44.5,46,1879.04
+EVT-315,Operaciones,Si,Factura_Urgente,No,10.7,45.5,41.0,39,1495.07
+EVT-316,Recursos Humanos,Si,Actualizacion_RH,No,8.4,67.2,44.6,46,2103.67
+EVT-317,Ventas,Si,LoveLetter_Adjunto,No,7.0,17.0,42.1,31,1400.13
+EVT-318,TI,Si,Factura_Urgente,No,9.4,69.5,41.0,51,2486.93
+EVT-319,TI,Si,Actualizacion_RH,No,9.9,28.1,24.6,39,1647.54
+EVT-320,Ventas,Si,LoveLetter_Adjunto,Si,5.0,44.3,,33,21154.18
+EVT-321,Finanzas,Si,Factura_Urgente,No,8.7,42.0,40.3,62,2616.89
+EVT-322,Recursos Humanos,No,LoveLetter_Adjunto,Si,3.0,83.2,63.1,38,19035.23
+EVT-323,Recursos Humanos,Si,Actualizacion_RH,No,6.9,25.6,47.1,30,1231.05
+EVT-324,Ventas,No,Actualizacion_RH,No,4.0,54.3,42.9,45,1926.45
+EVT-325,Operaciones,Si,Actualizacion_RH,No,7.2,76.3,41.8,43,2329.55
+EVT-326,Recursos Humanos,No,Factura_Urgente,No,1.7,75.2,71.6,37,1380.21
+EVT-327,Finanzas,Si,Actualizacion_RH,No,7.2,50.7,48.6,57,1947.88
+EVT-328,Finanzas,Si,Actualizacion_RH,No,7.5,38.7,36.0,71,3130.75
+EVT-329,Ventas,No,LoveLetter_Adjunto,Si,4.0,51.7,72.8,54,30271.77
+EVT-330,Ventas,No,Actualizacion_RH,No,3.0,69.6,56.9,62,2403.5
+EVT-331,Ventas,No,LoveLetter_Adjunto,Si,2.7,104.5,75.6,35,23132.71
+EVT-332,Recursos Humanos,Si,Factura_Urgente,Si,5.8,54.8,57.1,38,25367.29
+EVT-333,TI,Si,LoveLetter_Adjunto,No,5.5,73.3,48.2,48,2156.28
+EVT-334,TI,No,LoveLetter_Adjunto,Si,0.8,40.6,91.4,59,36550.9
+EVT-335,TI,No,LoveLetter_Adjunto,Si,0.5,123.2,64.5,41,27684.73
+EVT-336,TI,No,Factura_Urgente,Si,1.5,90.6,80.3,38,27816.27
+EVT-337,Operaciones,No,LoveLetter_Adjunto,Si,1.3,62.9,81.9,36,25755.69
+EVT-338,Recursos Humanos,Si,Factura_Urgente,No,9.5,54.6,30.8,40,1596.31
+EVT-339,Finanzas,No,LoveLetter_Adjunto,Si,2.3,,81.3,85,95800.0
+EVT-340,TI,Si,LoveLetter_Adjunto,No,12.0,53.0,24.0,43,1701.04
+EVT-341,Finanzas,Si,Factura_Urgente,No,9.5,43.6,39.9,58,2418.5
+EVT-342,Finanzas,Si,Actualizacion_RH,No,6.9,48.0,50.8,73,3428.79
+EVT-343,TI,Si,LoveLetter_Adjunto,Si,2.5,30.5,66.0,43,28734.13
+EVT-344,Ventas,Si,Factura_Urgente,No,12.0,56.5,34.1,43,1648.58
+EVT-345,Ventas,Si,Actualizacion_RH,Si,4.7,60.4,65.3,42,22773.89
+EVT-346,Finanzas,No,Factura_Urgente,Si,0.0,87.6,61.4,60,29476.23
+EVT-347,Finanzas,Si,LoveLetter_Adjunto,Si,9.5,41.4,49.5,72,30414.19
+EVT-348,TI,No,LoveLetter_Adjunto,Si,1.4,73.0,56.2,41,21461.53
+EVT-349,Ventas,Si,Actualizacion_RH,No,10.3,41.9,43.5,39,2268.64
+EVT-350,Finanzas,Si,LoveLetter_Adjunto,Si,8.6,47.1,,63,26036.64
