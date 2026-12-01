@@ -364,13 +364,19 @@ with tab1:
         })
         st.dataframe(tipos_df, use_container_width=True, hide_index=True)
 
+    st.markdown("#### 🔍 Muestra del Dataset Protegido (Columnas reales del CSV)")
+    st.caption("Los datos personales (nombres y correos) se excluyen del CSV analítico; cada registro se vincula únicamente mediante su ID técnico (`id_evento`).")
+    st.dataframe(
+        df_clean[["id_evento", "departamento", "capacitacion_previa", "senuelo_usado", "abrio_adjunto", "horas_capacitacion", "tiempo_reaccion_seg", "puntaje_vulnerabilidad", "impacto_economico_mxn"]].head(5),
+        use_container_width=True,
+        hide_index=True
+    )
     st.subheader("Preparación y Limpieza de Datos: Antes vs. Después (U3)")
     st.markdown(
         "Se aplicaron **tres técnicas justificadas**: **1) Imputación por mediana** (18 nulos en tiempo y 16 en vulnerabilidad, "
         "robusta frente a colas largas), **2) Capping / Winsorización con regla de Tukey (IQR)** para acotar valores extremos sin "
         "eliminar eventos, y **3) Estandarización Z-score** para equilibrar escalas antes de ejecutar K-means."
     )
-
     comp_limpieza = pd.DataFrame({
         "Métrica Evaluada": [
             "Media Tiempo Reacción (s)",
